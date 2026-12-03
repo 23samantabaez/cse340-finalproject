@@ -7,6 +7,8 @@ import { fileURLToPath } from "node:url";
 import { testConnection } from "./db/pool.js";
 import homeRoutes from "./routes/homeRoutes.js";
 import bearRoutes from "./routes/bearRoutes.js";
+import session from "express-session";
+import authRoutes from "./routes/authRoutes.js";
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -29,9 +31,28 @@ app.use(express.static(path.join(__dirname, "public")));
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 
+//Middleware
+app.use(
+  session({
+    secret: process.env.SESSION_SECRET,
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+      httpOnly: true,
+      secure: process.env.NODE_ENV === "production",
+      maxAge: 1000 * 60 * 60 * 24
+    }
+  })
+);
+app.use((req, res, next) => {
+  res.locals.currentUser = req.session.user || null;
+  next();
+});
+
 // Routes
 app.use("/", homeRoutes);
 app.use("/bears", bearRoutes);
+app.use("/auth", authRoutes);
 
 async function startServer() {
   try {

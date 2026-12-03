@@ -4,6 +4,16 @@
   <nav>
     <a href="/">Home</a>
     <a href="/bears">Build a Bear</a>
-    <a href="/login">Login</a>
+
+    <% if (currentUser) { %>
+      <span>Welcome, <%= currentUser.firstName %></span>
+
+      <form action="/auth/logout" method="POST">
+        <button type="submit">Log Out</button>
+      </form>
+    <% } else { %>
+      <a href="/auth/login">Log In</a>
+      <a href="/auth/register">Create Account</a>
+    <% } %>
   </nav>
 </header>
