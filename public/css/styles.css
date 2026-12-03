@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #392c32;
+  background: #fffaf3;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 6%;
+  background: white;
+  border-bottom: 1px solid #eadcdf;
+}
+
+.logo {
+  color: #e98b91;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+nav a {
+  color: #392c32;
+  text-decoration: none;
+}
+
+.hero {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 7rem 2rem;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #e98b91;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 4rem;
+  margin: 1rem 0;
+}
+
+.hero p {
+  color: #806e75;
+  line-height: 1.6;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.9rem 1.4rem;
+  border-radius: 10px;
+  background: #e98b91;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.site-footer {
+  padding: 2rem;
+  text-align: center;
+  color: #806e75;
+}
+
+.error-page {
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.builder-page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.builder-page h1 {
+  margin-bottom: 1rem;
+}
+
+.bear-form {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.bear-form input,
+.bear-form select {
+  padding: 0.8rem;
+  border: 1px solid #d8c8cc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.bear-form label {
+  margin-top: 0.75rem;
+  font-weight: bold;
+}

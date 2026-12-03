@@ -1,0 +1,63 @@
+<section class="builder-page">
+  <p class="eyebrow">Build My Bear</p>
+
+  <h1>Create Your Perfect Bear</h1>
+
+  <p>
+    Choose a fur color, outfit, and accessory for your custom bear.
+  </p>
+
+  <form class="bear-form">
+    <label for="bearName">Bear name</label>
+    <input
+      type="text"
+      id="bearName"
+      name="bearName"
+      placeholder="Enter a name"
+      required
+    >
+
+    <label for="furColor">Fur color</label>
+    <select id="furColor" name="furColorId" required>
+      <option value="">Choose a fur color</option>
+
+      <% furColors.forEach((color) => { %>
+        <option value="<%= color.id %>">
+          <%= color.name %>
+        </option>
+      <% }); %>
+    </select>
+
+    <label for="outfit">Outfit</label>
+    <select id="outfit" name="outfitId" required>
+      <option value="">Choose an outfit</option>
+
+      <% outfits.forEach((outfit) => { %>
+        <option value="<%= outfit.id %>">
+          <%= outfit.name %> - $<%= outfit.price %>
+        </option>
+      <% }); %>
+    </select>
+
+    <label for="accessory">Accessory</label>
+    <select id="accessory" name="accessoryId" required>
+      <option value="">Choose an accessory</option>
+
+      <% accessories.forEach((accessory) => { %>
+        <option value="<%= accessory.id %>">
+          <%= accessory.name %> - $<%= accessory.price %>
+        </option>
+      <% }); %>
+    </select>
+
+    <button
+      type="button"
+      class="button"
+      onclick="alert('Saving your bear will be added after authentication.')"
+    >
+      Save My Bear
+    </button>
+  </form>
+</section>
+
+The button is temporarily type="button" because customers cannot save bears until authentication is added.
