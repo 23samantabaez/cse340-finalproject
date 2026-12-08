@@ -1,0 +1,31 @@
+<section class="saved-bear">
+  <p class="eyebrow">Your saved bear</p>
+
+  <h1><%= bear.name %></h1>
+
+  <div class="bear-details">
+    <p>
+      <strong>Fur color:</strong>
+      <%= bear.fur_color %>
+    </p>
+
+    <p>
+      <strong>Outfit:</strong>
+      <%= bear.outfit %>
+    </p>
+
+    <p>
+      <strong>Accessory:</strong>
+      <%= bear.accessory %>
+    </p>
+
+    <p>
+      <strong>Price:</strong>
+      $<%= bear.price %>
+    </p>
+  </div>
+
+  <a href="/bears" class="button">
+    Build Another Bear
+  </a>
+</section>
