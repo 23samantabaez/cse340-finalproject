@@ -10,6 +10,7 @@ import bearRoutes from "./routes/bearRoutes.js";
 import session from "express-session";
 import authRoutes from "./routes/authRoutes.js";
 import errorHandler from "./middleware/errorHandler.js";
+import dashboardRoutes from "./routes/dashboardRoutes.js";
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -54,6 +55,9 @@ app.use((req, res, next) => {
 app.use("/", homeRoutes);
 app.use("/bears", bearRoutes);
 app.use("/auth", authRoutes);
+app.use("/dashboard", dashboardRoutes);
+
+//Error handling middleware
 app.use((req, res, next) => {
   const error = new Error("Page not found.");
   error.status = 404;
