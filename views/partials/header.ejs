@@ -7,6 +7,7 @@
 
     <% if (currentUser) { %>
       <span>Welcome, <%= currentUser.firstName %></span>
+      <a href="/dashboard">My Dashboard</a>
 
       <form action="/auth/logout" method="POST">
         <button type="submit">Log Out</button>

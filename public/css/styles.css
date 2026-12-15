@@ -148,3 +148,48 @@ h1 {
   background: #e6ffed;
   border-radius: 8px;
 }
+
+.dashboard-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.bear-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.bear-card {
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #eadcdf;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(80, 42, 54, 0.08);
+}
+
+.bear-card h2 {
+  margin-top: 0;
+}
+
+.card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.secondary-button {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.empty-state {
+  margin: 2rem 0;
+  padding: 2rem;
+  text-align: center;
+  background: #fff7f2;
+  border-radius: 16px;
+}
