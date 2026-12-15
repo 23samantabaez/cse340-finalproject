@@ -1,0 +1,62 @@
+<section class="dashboard-page">
+  <p class="eyebrow">Customer Dashboard</p>
+
+  <h1>Welcome, <%= user.firstName %>!</h1>
+
+  <p>
+    Here are the bears you have created.
+  </p>
+
+  <% if (bears.length === 0) { %>
+    <section class="empty-state">
+      <h2>You have not created a bear yet.</h2>
+      <p>Start building your first custom bear today.</p>
+
+      <a href="/bears" class="button">
+        Build a Bear
+      </a>
+    </section>
+  <% } else { %>
+    <div class="bear-grid">
+      <% bears.forEach((bear) => { %>
+        <article class="bear-card">
+          <h2><%= bear.name %></h2>
+
+          <p>
+            <strong>Fur color:</strong>
+            <%= bear.fur_color || "Not selected" %>
+          </p>
+
+          <p>
+            <strong>Outfit:</strong>
+            <%= bear.outfit || "Not selected" %>
+          </p>
+
+          <p>
+            <strong>Accessory:</strong>
+            <%= bear.accessory || "Not selected" %>
+          </p>
+
+          <p>
+            <strong>Price:</strong>
+            $<%= Number(bear.price).toFixed(2) %>
+          </p>
+
+          <div class="card-actions">
+            <a href="/bears/<%= bear.id %>" class="button">
+              View Bear
+            </a>
+
+            <button type="button" class="button secondary-button" disabled>
+              Order Coming Next
+            </button>
+          </div>
+        </article>
+      <% }); %>
+    </div>
+
+    <a href="/bears" class="button">
+      Build Another Bear
+    </a>
+  <% } %>
+</section>
