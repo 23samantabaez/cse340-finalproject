@@ -1,0 +1,35 @@
+<section class="order-page">
+  <p class="eyebrow">Create Order</p>
+
+  <h1>Order <%= bear.name %></h1>
+
+  <div class="order-card">
+    <p>
+      <strong>Fur color:</strong>
+      <%= bear.fur_color %>
+    </p>
+
+    <p>
+      <strong>Outfit:</strong>
+      <%= bear.outfit %>
+    </p>
+
+    <p>
+      <strong>Accessory:</strong>
+      <%= bear.accessory %>
+    </p>
+
+    <p>
+      <strong>Price:</strong>
+      $<%= Number(bear.price).toFixed(2) %>
+    </p>
+
+    <form action="/orders" method="POST">
+      <input type="hidden" name="bearId" value="<%= bear.id %>">
+
+      <button type="submit" class="button">
+        Confirm Order
+      </button>
+    </form>
+  </div>
+</section>
