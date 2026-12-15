@@ -189,7 +189,7 @@ h1 {
   text-decoration: none;
 }
 
-.secondary-button:hover {
+.secondary-button:hover, .orders-button:hover {
   background-color: #d8757c;
 }
 
@@ -248,4 +248,69 @@ h1 {
 
 .status-record h3 {
   margin-top: 0;
+}
+
+.orders-button {
+  margin-left: 0.75rem;
+  background-color: #aa9e85;
+}
+
+.saved-bear {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.saved-bear .eyebrow {
+  margin-bottom: 1rem;
+}
+
+.saved-bear h1 {
+  margin: 0 0 2rem;
+  color: #392c32;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+}
+
+.bear-details {
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+  padding: 2rem;
+  text-align: left;
+  background-color: #ffffff;
+  border: 1px solid #eadcdf;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(80, 42, 54, 0.08);
+}
+
+.bear-details p {
+  margin: 1rem 0;
+  color: #806e75;
+  font-size: 1.1rem;
+}
+
+.bear-details strong {
+  color: #392c32;
+}
+
+.saved-bear .button {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.order-button {
+  margin-left: 0.75rem;
+  background-color: #7567a8;
+}
+
+.order-button:hover {
+  background-color: #5f548d;
+}
+
+@media (max-width: 600px) {
+  .orders-button, .order-button {
+    display: block;
+    width: fit-content;
+    margin: 1rem 0 0;
+  }
 }
