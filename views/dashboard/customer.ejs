@@ -47,9 +47,9 @@
               View Bear
             </a>
 
-            <button type="button" class="button secondary-button" disabled>
-              Order Coming Next
-            </button>
+            <a href="/orders/new?bearId=<%= bear.id %>" class="button secondary-button">
+                Order This Bear
+            </a>
           </div>
         </article>
       <% }); %>
