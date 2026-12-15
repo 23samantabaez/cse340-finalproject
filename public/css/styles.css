@@ -193,3 +193,43 @@ h1 {
   background: #fff7f2;
   border-radius: 16px;
 }
+
+.order-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.order-card {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #eadcdf;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(80, 42, 54, 0.08);
+}
+
+.order-card h2 {
+  margin-top: 0;
+}
+
+.order-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.status-history {
+  display: grid;
+  gap: 1rem;
+}
+
+.status-record {
+  padding: 1rem;
+  background: #fff7f2;
+  border-left: 4px solid #e98b91;
+  border-radius: 8px;
+}
+
+.status-record h3 {
+  margin-top: 0;
+}
