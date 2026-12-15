@@ -1,0 +1,53 @@
+<section class="order-page">
+  <p class="eyebrow">Order Details</p>
+
+  <h1>Order #<%= order.id %></h1>
+
+  <div class="order-card">
+    <p>
+      <strong>Status:</strong>
+      <%= order.status %>
+    </p>
+
+    <p>
+      <strong>Total:</strong>
+      $<%= Number(order.total_amount).toFixed(2) %>
+    </p>
+
+    <p>
+      <strong>Created:</strong>
+      <%= new Date(order.created_at).toLocaleString() %>
+    </p>
+
+    <h2>Items</h2>
+
+    <% order.items.forEach((item) => { %>
+      <p>
+        <%= item.bear_name %> —
+        $<%= Number(item.price).toFixed(2) %>
+      </p>
+    <% }); %>
+  </div>
+
+  <h2>Status History</h2>
+
+  <div class="status-history">
+    <% history.forEach((record) => { %>
+      <article class="status-record">
+        <h3><%= record.new_status %></h3>
+
+        <p>
+          <%= record.notes || "No notes." %>
+        </p>
+
+        <small>
+          <%= new Date(record.changed_at).toLocaleString() %>
+        </small>
+      </article>
+    <% }); %>
+  </div>
+
+  <a href="/orders" class="button">
+    View My Orders
+  </a>
+</section>
