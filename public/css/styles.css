@@ -18,11 +18,31 @@ body {
   border-bottom: 1px solid #eadcdf;
 }
 
+
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
   color: #e98b91;
   font-size: 1.3rem;
   font-weight: bold;
   text-decoration: none;
+}
+
+.logo:hover {
+  color: #d8757c;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #e98b91;
+}
+
+.logo img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 nav {
@@ -316,7 +336,7 @@ h1 {
   border: none;
   border-radius: 8px;
   padding: 0.7rem 1rem;
-  background-color: #7567a8;
+  background-color: #aa9e85;
   color: white;
   font: inherit;
   font-weight: bold;
@@ -324,7 +344,7 @@ h1 {
 }
 
 .logout-button:hover {
-  background-color: #5f548d;
+  background-color: #e98b91;
 }
 
 .logout-button:focus-visible {

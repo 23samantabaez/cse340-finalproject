@@ -1,6 +1,11 @@
 <header class="site-header">
-  <a class="logo" href="/">Build My Bear</a>
-
+  <a class="logo" href="/">
+  <img
+    src="/images/bearlogo.jpg"
+    alt="Build My Bear logo"
+  >
+  <span>Build My Bear</span>
+</a>
   <nav>
     <a href="/">Home</a>
     <a href="/bears">Build a Bear</a>
@@ -9,8 +14,8 @@
       <span>Welcome, <%= currentUser.firstName %></span>
       <a href="/dashboard">My Dashboard</a>
 
-      <form action="/auth/logout" method="POST">
-        <button type="submit" >Log Out</button>
+      <form action="/auth/logout" method="POST" class="logout-form">
+        <button type="submit" class="logout-button">Log Out</button>
       </form>
       ]
     <% } else { %>
