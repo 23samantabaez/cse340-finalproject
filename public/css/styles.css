@@ -307,6 +307,31 @@ h1 {
   background-color: #5f548d;
 }
 
+.logout-form {
+  display: inline;
+  margin: 0;
+}
+
+.logout-button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  background-color: #7567a8;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: #5f548d;
+}
+
+.logout-button:focus-visible {
+  outline: 3px solid #e98b91;
+  outline-offset: 3px;
+}
+
 @media (max-width: 600px) {
   .orders-button, .order-button {
     display: block;
