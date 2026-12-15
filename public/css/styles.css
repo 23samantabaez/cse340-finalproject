@@ -182,8 +182,24 @@ h1 {
 }
 
 .secondary-button {
-  opacity: 0.6;
-  cursor: not-allowed;
+  opacity: 1;
+  cursor: pointer;
+  background-color: #e98b91;
+  color: white;
+  text-decoration: none;
+}
+
+.secondary-button:hover {
+  background-color: #d8757c;
+}
+
+.secondary-button:focus {
+  outline: none;
+}
+
+.secondary-button:focus-visible {
+  outline: 3px solid #6aa8e8;
+  outline-offset: 3px;
 }
 
 .empty-state {
