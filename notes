@@ -1,0 +1,7 @@
+current progress:
+- PostgreSQL connected
+- Seed data working
+- Registration and login working
+- Sessions working
+- Customers can build and save bears
+- Saved bears are linked to the logged-in customer
